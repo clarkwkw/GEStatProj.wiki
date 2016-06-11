@@ -1,5 +1,6 @@
 The algorithm can search for highly correlated questions based on different grouping.
 ###Usage:
+Import `correlation-bf.R`, then call
 
 `generateCor(grouping, questions, resultLimit, minRecord, isPositive)`
 
