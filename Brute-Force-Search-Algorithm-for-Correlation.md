@@ -14,7 +14,7 @@ where
 
 `minRecord` is a numeric value, if number of records of a group is less than minRecord, that group will be ignored
 
-`isPositive` is a boolean value, which indicates where the function is finding highly positive correlation or highly negative correlation
+`isPositive` is a boolean value, which indicates where the function ranks the correlation from 1 to -1 (TRUE) or -1 to 1 (FALSE)
 
 ###Example
 ```
