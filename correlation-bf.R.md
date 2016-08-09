@@ -6,7 +6,7 @@ Import `correlation-bf.R`, then call
 
 where
 
-`grouping` is a vector of column names, where these columns are used to identify participants' identity
+`grouping` is a vector of column names, where these columns are used to identify different groups of records
 
 `questions` is a vector of column names, where these columns are questions that may be correlated
 
