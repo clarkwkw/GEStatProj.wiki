@@ -11,7 +11,7 @@ where
 
 `questions` is a vector of column names, where these columns are questions that may be correlated
 
-`resultLimit` is a numeric value which limits the maximum number of related question that the function should return
+`resultLimit` is a numeric value which limits the maximum number of groups of each question that the function should return
 
 `minRecord` is a numeric value, if number of records of a group is less than minRecord, that group will be ignored
 
