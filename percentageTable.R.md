@@ -2,6 +2,8 @@ This function finds out the distribution of group(s) of participants over differ
 ###Pre-requisite:
 * Install package `ggplot2`
 
+(You can install it by typing `install.packages("ggplot2")` in the console of RStudio
+
 ###Usage:
 Import `correlation-maxGroupByQuestion.R`, then call
 
