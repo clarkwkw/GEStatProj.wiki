@@ -27,7 +27,7 @@ Note: toGraph is omitted, so it is FALSE
 
 In this case, the function will call `subsetNCalculate` to divide the records in to disjoint subsets first.
 
-e.g. Sex = F, SciBg = F, ENG = <5
+e.g. One of the groups would be Sex = F, SciBg = F, ENG = <5
 
 Then, the `subsetNCalculate` will find out the distribution over different option of Q20:
 e.g. 
