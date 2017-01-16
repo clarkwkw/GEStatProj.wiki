@@ -17,10 +17,17 @@ This is an implementation of neural network in Python. (Since the library is not
 
 ###Prerequisite:
 Before executing any part of the program, make sure you have:
+
 1. Installed [Python 2.7](https://www.python.org/download/releases/2.7/)
+
 2. Installed [Tensorflow](https://www.tensorflow.org/) library on Python
+
 3. Installed numpy library on Python (probably installed when installing Tensorflow)
+
 4. Pre-processed the data, including: 
+
   a. Converting multiple-choice question to multiple binary columns
+
   b. Grouping grades to one of "A", "B", "C", "D" and "F"
+
   c. Removing any record that has blank answer (besides columns edited in a. and b.)
