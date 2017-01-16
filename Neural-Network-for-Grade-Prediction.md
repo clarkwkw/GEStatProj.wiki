@@ -26,8 +26,17 @@ Before executing any part of the program, make sure you have:
 
 4. Pre-processed the data, including: 
 
-  a. Converting multiple-choice question to multiple binary columns
+   a. Converting multiple-choice question to multiple binary columns
 
-  b. Grouping grades to one of "A", "B", "C", "D" and "F"
+   b. Grouping grades to one of "A", "B", "C", "D" and "F"
 
-  c. Removing any record that has blank answer (besides columns edited in a. and b.)
+   c. Removing any record that has blank answer (besides columns edited in a. and b.)
+
+5. Changed the parameters to suit your needs, including:
+   network structure, training parameters, path to csv files, ...
+
+###Usage:
+`python %corresponding_py_file%`
+
+###Enquiry:
+For more information, feel free to ask Clark.
