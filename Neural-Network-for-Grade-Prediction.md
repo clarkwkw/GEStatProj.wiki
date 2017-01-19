@@ -1,4 +1,4 @@
-This is an implementation of neural network in Python. (Since the library is not stable in R.)
+This is an implementation of neural network in Python 2. (Since the library is not stable in R.)
 
 ###File Structure:
 `neural_network.py`: Contains most of the functionalities required. Not directly executable
@@ -7,12 +7,14 @@ This is an implementation of neural network in Python. (Since the library is not
 
 `train_exit.py`: Trains a network on questions available on entry and exit survey (and also background info)
 
-`test_entry.py`: Predicts student grades with data from entry survey
+`test_entry.py`: Predicts student grades with data from entry survey (a trained model should be provided)
 
-`test_exit.py`: Predicts students grades with data from entry and exit survey
+`test_exit.py`: Predicts students grades with data from entry and exit survey (a trained model should be provided)
 
 
 ###Network Structure:
+(simplified representation)
+
 ![Network Structure](https://dl.dropboxusercontent.com/u/38578127/GEStatProject/neural%20network.png)
 
 ###Prerequisite:
