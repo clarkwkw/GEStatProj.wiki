@@ -33,6 +33,7 @@ Before executing any part of the program, make sure you have:
    b. Grouping grades to one of "A", "B", "C", "D" and "F"
 
    c. Removing any record that has blank answer (besides columns edited in a. and b.)
+   (These can be done by running inputCSV.R and preprocess.R sequentially.)
 
 5. Changed the parameters to suit your needs, including:
    network structure, training parameters, path to csv files, ...
