@@ -20,7 +20,7 @@ This is an implementation of neural network in Python 2. (Since the library is n
 ###Prerequisite:
 Before executing any part of the program, make sure you have:
 
-1. Installed [Python 2.7](https://www.python.org/download/releases/2.7/)
+1. Installed [Python 3.5](https://www.python.org/)
 
 2. Installed [Tensorflow](https://www.tensorflow.org/) library on Python
 
